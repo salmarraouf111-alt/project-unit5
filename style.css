@@ -1,0 +1,282 @@
+/* General Styles */
+body {
+    background-color: #eff2f1;
+}
+
+/* Navbar Styling */
+.custom-navbar {
+    background-color: #3b5d50;
+    padding: 20px 0;
+}
+.custom-navbar .navbar-brand {
+    font-size: 32px;
+    font-weight: 600;
+    color: #ffffff;
+}
+.custom-navbar .navbar-brand span {
+    opacity: 0.4;
+}
+.custom-navbar .custom-navbar-nav li a {
+    color: #ffffff;
+    opacity: 0.5;
+}
+.custom-navbar .custom-navbar-nav li.active a,
+.custom-navbar .custom-navbar-nav li a:hover {
+    opacity: 1;
+}
+
+/* Hero Section Styling */
+.hero {
+    background: #3b5d50;
+    padding: 60px 0;
+    color: #ffffff;
+}
+.hero h1 {
+    font-weight: 700;
+    font-size: 3.5rem;
+    margin-bottom: 30px;
+}
+.hero h1 span {
+    display: block;
+    color: rgba(255, 255, 255, 0.6);
+}
+.hero p {
+    color: rgba(255, 255, 255, 0.5);
+}
+.btn-secondary {
+    background-color: #f9bf29;
+    border-color: #f9bf29;
+    color: #2f2f2f;
+    border-radius: 50px;
+}
+.btn-white-outline {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    border-radius: 50px;
+}
+
+/* Product Section Styling */
+.product-section {
+    padding: 7rem 0;
+}
+.product-item {
+    text-align: center;
+    position: relative;
+    display: block;
+    text-decoration: none;
+    color: #2f2f2f;
+}
+.product-item .product-thumbnail {
+    margin-bottom: 30px;
+    transition: 0.3s all ease;
+}
+.product-item:hover .product-thumbnail {
+    transform: translateY(-20px);
+}
+.product-item .product-title {
+    font-weight: 700;
+    font-size: 1rem;
+}
+.product-item .product-price {
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+.icon-cross {
+    width: 35px;
+    height: 35px;
+    background: #2f2f2f;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: 0.3s all ease;
+}
+.product-item:hover .icon-cross {
+    opacity: 1;
+    bottom: -15px;
+}
+/* Why Choose Us Section Styling */
+.why-choose-section {
+    padding: 7rem 0;
+}
+
+.why-choose-section .section-title {
+    color: #2f2f2f;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.why-choose-section .img-wrap {
+    position: relative;
+}
+
+/* النقاط الصفراء خلف الصورة */
+.why-choose-section .img-wrap:before {
+    position: absolute;
+    content: "";
+    width: 255px;
+    height: 217px;
+    background-image: url("../images/dots-yellow.svg"); /* تأكد من مسار الصورة */
+    background-repeat: no-repeat;
+    background-size: contain;
+    transform: translate(-40%, -20%);
+    z-index: -1;
+}
+
+.why-choose-section .img-wrap img {
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.feature {
+    margin-bottom: 30px;
+}
+
+.feature .icon {
+    display: inline-block;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* الدائرة الشفافة خلف الأيقونة */
+.feature .icon:before {
+    content: "";
+    width: 33px;
+    height: 33px;
+    position: absolute;
+    background: rgba(59, 93, 80, 0.2);
+    border-radius: 50%;
+    right: -8px;
+    bottom: 0;
+    z-index: -1;
+}
+
+.feature h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2f2f2f;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 14px;
+    line-height: 22px;
+    color: #6a6a6a;
+}
+/* Testimonial Section Styling */
+.testimonial-section {
+    padding: 5rem 0 10rem 0;
+}
+
+.testimonial-section .section-title {
+    margin-bottom: 40px;
+}
+
+.testimonial-section blockquote {
+    font-size: 18px;
+    font-style: italic;
+    color: #6a6a6a;
+    line-height: 1.8;
+}
+
+.author-pic {
+    width: 80px;
+    margin: 0 auto 20px auto;
+}
+
+.author-pic img {
+    border-radius: 50%;
+}
+
+.author-info h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2f2f2f;
+    margin-bottom: 0;
+}
+
+.author-info .position {
+    color: #999;
+    font-size: 12px;
+}
+
+/* تخصيص شكل أسهم الـ Carousel */
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: rgba(59, 93, 80, 0.2); /* نفس لون الثيم الأخضر */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    background-size: 50%;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 5%;
+}
+/* Footer Section Styling */
+.footer-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.footer-section .relative {
+    position: relative;
+}
+
+/* تنسيق صورة الأريكة في التذييل */
+.footer-section .sofa-img {
+    position: absolute;
+    top: -200px; /* ترفع الصورة فوق التذييل قليلاً */
+    right: 0;
+    z-index: 1;
+    max-width: 380px;
+}
+
+.footer-section a {
+    text-decoration: none;
+    color: #2f2f2f;
+    transition: .3s all ease;
+}
+
+.footer-section a:hover {
+    color: rgba(47, 47, 47, 0.5);
+}
+
+.footer-section .subscription-form {
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 2;
+    margin-top: 100px;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.footer-logo span {
+    color: #3b5d50;
+}
+
+.custom-social li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.custom-social li a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dce5e4;
+    border-radius: 50%;
+    color: #3b5d50;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #6a6a6a;
+}
